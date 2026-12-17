@@ -75,11 +75,3 @@ end, { desc = "Find Files (cwd)" })
 map("n", "<leader>fF", function()
     Snacks.picker.files({ cwd = LazyVim.root()  })
 end, { desc = "Find Files (root dir)" })
-
--- Snacks Explorer in centered view
-map("n", "<leader>e", function()
-    Snacks.picker.explorer({
-        auto_close = true,
-        layout = { preset = "default", preview = true },
-    })
-end, { desc = "Explorer (centered, cwd)" })

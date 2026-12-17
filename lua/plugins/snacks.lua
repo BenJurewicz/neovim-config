@@ -37,7 +37,17 @@ return {
             end,
             desc = "Explorer Snacks (root dir)",
         },
-        { "<leader>e", "<leader>fe", desc = "Explorer Snacks (root dir)", remap = true },
+        {
+            "<leader>e",
+            function()
+                Snacks.picker.explorer({
+                    cwd = vim.fn.getcwd(),
+                    auto_close = true,
+                    layout = { preset = "default", preview = true },
+                })
+            end,
+            desc = "Explorer (centered, cwd)",
+        },
     },
     opts = {
         scratch = {
